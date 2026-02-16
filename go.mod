@@ -4,7 +4,7 @@ go 1.25.1
 
 require (
 	github.com/auraspeak/protocol v0.0.0-pre0.1
-	github.com/pion/dtls/v3 v3.0.10
+	github.com/pion/dtls/v3 v3.1.2
 	github.com/sirupsen/logrus v1.9.4
 	github.com/stretchr/testify v1.11.1
 )
